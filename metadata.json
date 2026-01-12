@@ -1,0 +1,5 @@
+{
+  "name": "Gemini League Soccer",
+  "description": "A fast-paced 2D arcade football game with AI opponents, persistent player stats, and real-time AI commentary powered by Gemini.",
+  "requestFramePermissions": []
+}
